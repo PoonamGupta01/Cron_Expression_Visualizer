@@ -1,0 +1,37 @@
+.cron-evaluator-container {
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 20px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.cron-input-section {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.cron-input-section input {
+  width: 150px;
+  padding: 6px 10px;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.parsed-fields {
+  margin-top: 10px;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+}
+
+.cron-field {
+  margin: 5px 0;
+  margin-right: 271px;
+}
